@@ -1,0 +1,23 @@
+# Generated build artifacts
+build/
+dist/
+
+# Typst outputs
+*.pdf
+*.log
+
+# Tytanic artifacts
+tests/**/out/
+tests/**/diff/
+
+# JJ repository metadata
+.jj/
+
+# Local package cache
+.typst/packages/
+
+# Editor metadata
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
